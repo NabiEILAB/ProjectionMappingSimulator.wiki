@@ -1,1 +1,1 @@
-위키 테스트![](screenshot1)
+위키 테스트![](screenshot1.png)
