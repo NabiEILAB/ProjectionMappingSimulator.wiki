@@ -17,6 +17,7 @@ Addon 리스트
 - ofxAssimpModelLoader  
 - ofxGui  
 - ofxOpenCv  
+
 프로젝트 생성 후 깃헙의 코드를 압축해제하여  
 wiki, src, bin 폴더의 내용만 해당 Visual Studio 프로젝트에서 이용한다.  
 
