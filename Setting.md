@@ -19,5 +19,7 @@ Addon 리스트
 - ofxOpenCv  
 
 프로젝트 생성 후 깃헙의 코드를 압축해제하여  
-wiki, src, bin 폴더의 내용만 해당 Visual Studio 프로젝트에서 이용한다.  
+src폴더의 소스코드파일을 프로젝트에 적용
+bin폴더의 리소스파일을 프로젝트에 적용
+그 후 64bit release 모드로 컴파일
 
