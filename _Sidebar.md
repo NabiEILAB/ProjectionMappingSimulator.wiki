@@ -15,3 +15,4 @@
 # Customization
 [빔 프로젝터 스펙 추가하기](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0-%EC%8A%A4%ED%8E%99-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 # Knowing issues
+[모델링 텍스쳐 누락 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%85%8D%EC%8A%A4%EC%B3%90-%EC%98%81%EC%97%AD-%EB%88%84%EB%9D%BD-%EB%AC%B8%EC%A0%9C)
