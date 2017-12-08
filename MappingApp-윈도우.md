@@ -1,4 +1,4 @@
-## MappingApp
+## MappingApp UI
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/MappingApp/screenshot01.png]]  
 
 메인 화면과 함께 우측에 별도의 창이 항상 구동된다.  
