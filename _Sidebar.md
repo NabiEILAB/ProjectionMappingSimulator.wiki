@@ -15,5 +15,5 @@
 # Customization
 [빔 프로젝터 스펙 추가하기](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0-%EC%8A%A4%ED%8E%99-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 # Knowing issues
-[모델링 텍스쳐 누락 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%85%8D%EC%8A%A4%EC%B3%90-%EC%98%81%EC%97%AD-%EB%88%84%EB%9D%BD-%EB%AC%B8%EC%A0%9C)
-[파일 다이얼로그 위치에 따른 모델링 크기 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9D%B4%EC%96%BC%EB%A1%9C%EA%B7%B8-%EC%9C%84%EC%B9%98%EC%97%90-%EB%94%B0%EB%9D%BC-%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%81%AC%EA%B8%B0%EA%B0%92-%EC%B0%A8%EC%9D%B4-%EB%B0%9C%EC%83%9D)
+[모델링 텍스쳐 누락 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%85%8D%EC%8A%A4%EC%B3%90-%EC%98%81%EC%97%AD-%EB%88%84%EB%9D%BD-%EB%AC%B8%EC%A0%9C)  
+[파일 다이얼로그 위치에 따른 모델링 크기값 차이 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9D%B4%EC%96%BC%EB%A1%9C%EA%B7%B8-%EC%9C%84%EC%B9%98%EC%97%90-%EB%94%B0%EB%9D%BC-%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%81%AC%EA%B8%B0%EA%B0%92-%EC%B0%A8%EC%9D%B4-%EB%B0%9C%EC%83%9D)
