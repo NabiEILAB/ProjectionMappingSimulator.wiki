@@ -2,7 +2,7 @@
 [Home](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki)  
 [개요](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EA%B0%9C%EC%9A%94)  
 
-# Instructions
+# How to use
 [Setting](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/Setting)  
 [메인화면](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4)  
 [드롭다운 메뉴](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4)  
