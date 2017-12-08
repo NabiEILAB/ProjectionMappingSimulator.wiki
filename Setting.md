@@ -12,7 +12,7 @@ xcodeproj 파일을 열고 나서 64bit release 모드로 컴파일
 
 ### Windows  
 Visual Studio로 'openFrameworks 전용' 프로젝트와 솔루션을 생성한다.  
-단 프로젝트 생성시 소스코드 구동을 위해서 별개의 openFrameworks의 addons을 첨부하여 생성해야한다.  
+프로젝트 생성시 소스코드 구동을 위해서 별개의 openFrameworks의 addons을 첨부하여 생성해야한다.  
 Addon 리스트  
 - ofxAssimpModelLoader  
 - ofxGui  
