@@ -52,13 +52,18 @@ openFrameworks 자체적으로 Perspective 성격의 행렬인 projection 행렬
 #### bias 행렬  
 screenshot06 코드 사진
 연산 결과값을 0 ~ 1사이로 정규화시켜주는 행렬로 단순히 0.5씩 scale하고 0.5씩 translate하는
-매우 간단한 행렬이다. 그러나 openFrameworks 자체적인 차이로 생성시 약간의 차이가 있다.
+매우 간단한 행렬이다. 그러나 openFrameworks 자체적인 설계로 인해 공식과는 약간의 차이가 있다.
 - y좌표 scale을 0.5가 아닌 -0.5로 한다.  
   openFrameworks는 좌표의 시작점이 좌측 하단이기 때문(원래 공식은 좌측상단 기준)  
 - 추가적으로 x좌표를 영상의 가로(width)만큼 y좌표를 영상의 세로(heigh)만큼 scale 해준다.  
   영상이 계속 빔 프로젝터가 바라보는 위치로 고정시켜주기 위함  
 screenshot07 코드 사진  
 구해낸 모든 행렬을 곱한 projectorMatrix를 쉐이더로 넘기면 된다.  
+screenshot08  
+그림과 같이 프로젝터의 위치로부터 모델링과의 위치관계를 고려해  
+마치 빔 프로젝터를 통해 영상을 투사한것 같은 결과를 나타내게 된다.  
+그러나, 영상이 입혀져선 안되는 위치의 경우도 그대로 입혀지는 문제로 인해  
+Projective Texturing 만으로는 올바른 결과를 나타낼 수 없다.  
 ### Shadow Mapping 쉐이더  
 ### Point Lighting 쉐이더  
 ### 그 외 쉐이더  
