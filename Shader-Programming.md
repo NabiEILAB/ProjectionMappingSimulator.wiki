@@ -3,16 +3,16 @@
 연산을 해주는 쉐이더를 통해 프로젝션 맵핑을 구현하였다.  
 
 ### openFrameworks에서의 쉐이더  
-[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot1.png]]  
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot01.png]]  
 openFrameworks에서 쉐이더를 이용하려면 동일한 이름을 가진 vert,frag 확장자명을 가진 텍스트파일을  
 코드내에서 ofShader 클래스로 생성후 load()함수를 이용하면 프로그램내에서 이용할 수 있다.  
 
-[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot2.png]]  
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot02.png]]  
 쉐이더를 이용한 상태로 렌더링을 하려면 ofShader의 begin()과 end()함수 호출부 사이에 draw()함수와 같은  
 모델링을 렌더링하는 함수를 호출하면 쉐이더가 적용된 채로 렌더링 된다.  
 
 ### 개념  
-[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot3.png]]  
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot03.png]]  
 openFrameworks 자체적으로 OpenGL과 GLSL 쉐이더 언어를 제공한다.  
 제공되는 GLSL 기반의 쉐이더 파일을 작성하여 본 코드내에서  
 상단의 그림과 같이 빔 프로젝터와 3D 모델링의 정보를 쉐이더 파일내에서  
@@ -30,20 +30,20 @@ openFrameworks 자체적으로 OpenGL과 GLSL 쉐이더 언어를 제공한다.
 그 외의 쉐이더 파일은 프로젝션 맵핑이 아닌 단순한 광원 연산만을 해준다.  
 
 ### Projective Texturing 쉐이더  
-[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot4.png]]  
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot04.png]]  
 링크 9.3 참조(http://developer.download.nvidia.com/CgTutorial/cg_tutorial_chapter09.html)  
 Projective Texturing은 상단의 그림처럼 마치 빔 프로젝터를 이용하여  
 물체에 비춘것과 같이 텍스쳐 좌표를 연산해주는 쉐이더 기법이다.  
 프로젝션 맵핑이라는 개념에 가장 핵심적인 형태로 연산을 해주는 중요한 연산을 담당하였다.  
 
-[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot5.png]]  
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot05.png]]  
 Projective Texturing의 공식과 같은 연산이 쉐이더 내에서 이루어지면  
 텍스쳐가 최종적으로 입혀질 좌표인 s,t,r,q를 얻어낼 수 있다. 이를 얻어내기 위해  
 5가지의 행렬이 필요하다. Modelign Matrix와 x,y,z,w는 3D 모델링 자체적으로 쉽게 구할 수 있다.  
 그러나 나머지 3가지의 행렬은 빔 프로젝터 오브젝트의 정보를 토대로 직접 연산하여야 한다.  
 
 #### Light View(look at) 행렬  
-[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot6.png]]  
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot06.png]]  
 openFrameworks 자체적으로 Look at 행렬을 연산해주는 makeLookAtViewMatrix()라는 함수가 존재한다.  
 해당 함수의 파라미터로 3가지의 ofVec3f 형태의 3가지의 좌표정보가 필요하다.  
 - projectorPos  
