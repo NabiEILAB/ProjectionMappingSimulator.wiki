@@ -13,6 +13,13 @@ openFrameworks 자체적으로 OpenGL과 GLSL 쉐이더 언어를 제공한다.
 - Shadow Mapping 쉐이더  
 - Point Lighting 쉐이더  
 
+쉐이더 파일이 존재하는곳은 다음과 같다.  
+- (프로젝트 디렉토리)/bin/data/TextureProjection.vert  
+- (프로젝트 디렉토리)/bin/data/TextureProjection.frag  
+- (프로젝트 디렉토리)/bin/data/DepthStoring.vert  
+- (프로젝트 디렉토리)/bin/data/DepthStoring.frag  
+그 외의 쉐이더 파일은 프로젝션 맵핑이 아닌 단순한 광원 연산만을 해준다.  
+
 ### Projective Texturing 쉐이더  
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot02.png]]  
 링크 9.3 참조(http://developer.download.nvidia.com/CgTutorial/cg_tutorial_chapter09.html)  
@@ -25,9 +32,6 @@ Projective Texturing의 공식과 같은 연산이 쉐이더 내에서 이루어
 텍스쳐가 최종적으로 입혀질 좌표인 s,t,r,q를 얻어낼 수 있다. 이를 얻어내기 위해  
 5가지의 행렬이 필요하다. Modelign Matrix와 x,y,z,w는 3D 모델링 자체적으로 쉽게 구할 수 있다.  
 그러나 나머지 3가지의 행렬은 빔 프로젝터 오브젝트의 정보를 토대로 직접 연산하여야 한다.  
-쉐이더 파일 위치  
-- (프로젝트 디렉토리)/bin/data/ProjectorTexture.vert  
-- (프로젝트 디렉토리)/bin/data/ProjectorTexture.frag  
 
 #### Light View(look at) 행렬  
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot04.png]]  
