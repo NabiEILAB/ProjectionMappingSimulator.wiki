@@ -79,7 +79,9 @@ openFrameworks 자체적으로 Perspective 성격의 행렬인 projection 행렬
 Projective Texturing 만으로는 올바른 결과를 나타낼 수 없다.  
 
 ### Shadow Mapping 쉐이더  
-
+앞서 Projective Texturing 만으로는 프로젝터가 바라보는 위치의 모델링의 모든 텍스쳐좌표에  
+영상 텍스쳐를 입힌다는 단점이 있다. 이를 해결하기 위해 모델링의 모든 텍스쳐 좌표의 z값들을 비교하여  
+그림자 영역과 텍스쳐 영역으로 판별해주는 Shadow Mapping 기법을 이용한다.  
 
 ### Point Lighting 쉐이더  
 ### 그 외 쉐이더  
