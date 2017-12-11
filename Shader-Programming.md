@@ -77,6 +77,9 @@ openFrameworks 자체적으로 Perspective 성격의 행렬인 projection 행렬
 마치 빔 프로젝터를 통해 영상을 투사한것 같은 결과를 나타내게 된다.  
 그러나, 영상이 입혀져선 안되는 위치의 경우도 그대로 입혀지는 문제로 인해  
 Projective Texturing 만으로는 올바른 결과를 나타낼 수 없다.  
+
 ### Shadow Mapping 쉐이더  
+
+
 ### Point Lighting 쉐이더  
 ### 그 외 쉐이더  
