@@ -78,10 +78,50 @@ openFrameworks 자체적으로 Perspective 성격의 행렬인 projection 행렬
 그러나, 영상이 입혀져선 안되는 위치의 경우도 그대로 입혀지는 문제로 인해  
 Projective Texturing 만으로는 올바른 결과를 나타낼 수 없다.  
 
+#### 관련 레퍼런스
+http://prog3.com/sbdm/blog/pizi0475/article/details/7932924  
+http://diehard98.tistory.com/entry/Projective-Texture-Mapping-with-OpenGL-GLSL  
+https://forum.openframeworks.cc/t/projective-texture-mapping-glsl/23677
+
+
 ### Shadow Mapping 쉐이더  
 앞서 Projective Texturing 만으로는 프로젝터가 바라보는 위치의 모델링의 모든 텍스쳐좌표에  
 영상 텍스쳐를 입힌다는 단점이 있다. 이를 해결하기 위해 모델링의 모든 텍스쳐 좌표의 z값들을 비교하여  
 그림자 영역과 텍스쳐 영역으로 판별해주는 Shadow Mapping 기법을 이용한다.  
+텍스쳐 좌표의 z값(깊이)를 저장해놓은 메모리를 이용하기 때문에  
+Depth Buffered Shadow(깊이 버퍼 그림자)기법이라고도 불린다.  
+
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot09.png]]  
+쉐이더 이용 개요를 다시 세분화 해보면 쉐이더를 크게 2가지로 나누어 이용한다.  
+첫번째로 우선 모델링의 텍스쳐 좌표의 z값을 저장한 Shadow Map을 작성하기 위해  
+Shadow Mapping Shader를 이용해 렌더링을 실시한다( = First Pass Rendering)  
+그 뒤, 작성된 Shadow Map을 두번째 쉐이더로 넘겨주어 두번째 쉐이더에서는  
+받아낸 Shadow Map을 이용하여 해당 좌표가 텍스쳐 영역인지 그림자 영역인지 판별하여  
+텍스쳐를 입힌다.(= Second Pass Rendering)  
+렌더링을 총 2번하기 때문에 2-Pass Rendering이라고도 불린다.  
+
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot10.png]]  
+Shadow Map은 텍스쳐의 형태로 이용해야한다. 이를 위해 Shadow Map은 각 빔 프로젝터 오브젝트마다  
+개별로 하나씩 FBO의 형태로 저장해두어 이용한다. openFrameworks 자체적으로 모델링의 텍스쳐 좌표의  
+z값을 저장하게끔 FBO를 생성할 수 있다. Shadow Mapping Shader는 코드상으로는 아무런 작업도 시행하지 않는다.  
+단순히 빔 프로젝터의 시점에서 모델링을 렌더링한것을 FBO에 저장하는 작업만 수행한다.  
+만든 Shadow Map을 앞서 만들었던 Projective Texturing Shader로 넘겨서 그림자 판별후 텍스쳐를 입힌다.  
+
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot11.png]]  
+연산 결과로 그림자 영역인 부분은 음영처리가 되어 의도한 결과가 나왔으나  
+오히려 텍스쳐 영역이 그림자 영역과 뒤섞인듯한 결과를 나타내었다.  
+
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot12.png]]  
+렌더링을 진행하는 시점이 일직선이 아닌 경우에 발생하는 문제로 z-fighting이라고도 불린다.  
+단순히 그림자 판별식에서 약간의 허용 오차범위를 설정하면 해결할 수 있다.  
+
+[[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot13.png]]  
+그림자의 경계부분이 약간 투박한 감이 있으나 의도한 결과를 나타낸다.  
+
+#### 관련 레퍼런스
+http://www.fabiensanglard.net/shadowmappingVSM/  
+http://www.sunandblackcat.com/tipFullView.php?l=eng&topicid=34  
+http://www.opengl-tutorial.org/kr/intermediate-tutorials/tutorial-16-shadow-mapping/  
 
 ### Point Lighting 쉐이더  
 ### 그 외 쉐이더  
