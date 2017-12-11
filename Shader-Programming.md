@@ -4,12 +4,14 @@
 
 ### openFrameworks에서의 쉐이더  
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot01.png]]  
-openFrameworks에서 쉐이더를 이용하려면 동일한 이름을 가진 vert,frag 확장자명을 가진 텍스트파일을  
-코드내에서 ofShader 클래스로 생성후 load()함수를 이용하면 프로그램내에서 이용할 수 있다.  
+openFrameworks에서 쉐이더를 이용하려면 동일한 이름을 가진  
+vert,frag 확장자명을 가진 텍스트파일을 코드내에서 ofShader 클래스로 생성후  
+load()함수를 이용하면 프로그램내에서 이용할 수 있다.  
 
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot02.png]]  
-쉐이더를 이용한 상태로 렌더링을 하려면 ofShader의 begin()과 end()함수 호출부 사이에 draw()함수와 같은  
-모델링을 렌더링하는 함수를 호출하면 쉐이더가 적용된 채로 렌더링 된다.  
+쉐이더를 이용한 상태로 렌더링을 하려면 ofShader의 begin()과 end()함수  
+호출부 사이에 draw()함수와 같은 모델링을 렌더링하는 함수를 호출하면  
+쉐이더가 적용된 채로 렌더링 된다.  
 
 ### 개념  
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot03.png]]  
