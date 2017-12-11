@@ -8,10 +8,10 @@ openFrameworks 자체적으로 OpenGL과 GLSL 쉐이더 언어를 제공한다.
 제공되는 GLSL 기반의 쉐이더 파일을 작성하여 본 코드내에서  
 상단의 그림과 같이 빔 프로젝터와 3D 모델링의 정보를 쉐이더 파일내에서  
 이용하여 비디오 텍스쳐가 입혀질 위치를 결정하여 가상공간에서 프로젝션 맵핑을 구현하였다.  
-쉐이더는 크게 3가지의 기법을 혼합하여 작성하였다.
-- Projective Texturing 쉐이더
-- Shadow Mapping 쉐이더
-- Point Lighting 쉐이더
+쉐이더는 크게 3가지의 기법을 혼합하여 작성하였다.  
+- Projective Texturing 쉐이더  
+- Shadow Mapping 쉐이더  
+- Point Lighting 쉐이더  
 
 ### Projective Texturing 쉐이더  
 screenshot02 - 투영 텍스쳐 맵핑 그림  
@@ -22,12 +22,12 @@ Projective Texturing은 상단의 그림처럼 마치 빔 프로젝터를 이용
 screenshot03 - 투영 텍스쳐 맵핑 공식 개요  
 Projective Texturing의 공식과 같은 연산이 쉐이더 내에서 이루어지면  
 텍스쳐가 최종적으로 입혀질 좌표인 s,t,r,q를 얻어낼 수 있다. 이를 얻어내기 위해  
-5가지의 행렬이 필요하다. Modelign Matrix와 x,y,z,w는 3D 모델링 자체적으로 쉽게 구할 수 있다.
-그러나 나머지 3가지의 행렬은 빔 프로젝터 오브젝트의 정보를 토대로 직접 연산하여야 한다.
+5가지의 행렬이 필요하다. Modelign Matrix와 x,y,z,w는 3D 모델링 자체적으로 쉽게 구할 수 있다.  
+그러나 나머지 3가지의 행렬은 빔 프로젝터 오브젝트의 정보를 토대로 직접 연산하여야 한다.  
 #### Light View(look at) 행렬  
 screenshot04 - 코드사진  
 openFrameworks 자체적으로 Look at 행렬을 연산해주는 makeLookAtViewMatrix()라는 함수가 존재한다.  
-본 함수의 파라미터로 3가지의 ofVec3f 형태의 3가지의 좌표정보가 필요하다.  
+해당 함수의 파라미터로 3가지의 ofVec3f 형태의 3가지의 좌표정보가 필요하다.  
 - projectorPos  
   빔 프로젝터의 현재 좌표위치  
 - projectorTarget  
@@ -37,8 +37,28 @@ openFrameworks 자체적으로 Look at 행렬을 연산해주는 makeLookAtViewM
 #### Light Frustum(projection) 행렬  
 screenshot05 - 코드사진  
 openFrameworks 자체적으로 Perspective 성격의 행렬인 projection 행렬을 연산해주는 newPerspectiveMatrix()라는 함수가 존재한다.  
-
-#### bias 행렬
+해당 함수의 파라미터로 4가지의 정보가 필요하다.  
+- fov  
+  Field of view 혹은 Angle of view의 의미로 본 프로그램에서는  
+  빔 프로젝터가 투사할 영상의 크기를 의미한다.  
+  2 x atan(영상의 세로길이 / (2 x 빔 프로젝터와 최대 투사영역과의 거리)) x RAD2DEG라는 공식으로 얻을 수 있다.  
+- aspect  
+  영상의 종횡비를 의미한다.  
+  (영상의 가로/영상의 세로)  
+- distance / 1000  
+  빔 프로젝터와 최대 투사영역과의 거리(-3000과 빔 프로젝터의 z값의 차)를 단순히 1000으로 나눈 값  
+- distance  
+  빔 프로젝터와 최대 투사영역과의 거리(-3000과 빔 프로젝터의 z값의 차)  
+#### bias 행렬  
+screenshot06 코드 사진
+연산 결과값을 0 ~ 1사이로 정규화시켜주는 행렬로 단순히 0.5씩 scale하고 0.5씩 translate하는
+매우 간단한 행렬이다. 그러나 openFrameworks 자체적인 차이로 생성시 약간의 차이가 있다.
+- y좌표 scale을 0.5가 아닌 -0.5로 한다.  
+  openFrameworks는 좌표의 시작점이 좌측 하단이기 때문(원래 공식은 좌측상단 기준)  
+- 추가적으로 x좌표를 영상의 가로(width)만큼 y좌표를 영상의 세로(heigh)만큼 scale 해준다.  
+  영상이 계속 빔 프로젝터가 바라보는 위치로 고정시켜주기 위함  
+screenshot07 코드 사진  
+구해낸 모든 행렬을 곱한 projectorMatrix를 쉐이더로 넘기면 된다.  
 ### Shadow Mapping 쉐이더  
 ### Point Lighting 쉐이더  
 ### 그 외 쉐이더  
