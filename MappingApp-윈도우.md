@@ -4,6 +4,8 @@
 메인 화면과 함께 우측에 별도의 창이 항상 구동된다.  
 'MappingApp'이라 이름 붙여진 openFrameworks에서 제공되는 커스텀 ofBaseApp 클래스로  
 해당 창을 통해 추가적인 기능을 이용할 수 있다.  
+두 창이 서로 떨어진 상태로 프로그램이 작동된다면  
+마우스를 이용해 MappingApp 상단부를 드래그하여 옮길 수 있다.  
 
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/MappingApp/screenshot02.png]]  
 
