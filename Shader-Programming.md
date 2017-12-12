@@ -138,6 +138,8 @@ http://www.opengl-tutorial.org/kr/intermediate-tutorials/tutorial-16-shadow-mapp
 빔 프로젝터와의 거리에 관계없이 모든 모델링에 입혀지는 텍스쳐의 밝기값이  
 일정하다는 단점이 있다. 이를 해결하기 위해 쉐이더중 광원 맵핑을 구현하였으며  
 광원 맵핑중 Point Lighting(점광원) 기법을 이용하였다.  
+기존의 Projective Texturing이 쓰인 쉐이더 파일과 동일한 곳에서  
+쓰였으며 2가지 기법을 모두 혼합하여 사용한다.  
 
 [[https://github.com/NabiEILAB/ProjectorSimulator/blob/master/wiki/ShaderProgramming/screenshot16.png]]  
 프로젝터와 텍스쳐 좌표간의 거리를 고려하여 일정 거리에 따라 텍스쳐 밝기값을 늘리거나 줄이는 형태로  
