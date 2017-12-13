@@ -18,4 +18,5 @@
 # Known issues
 [모델링 텍스쳐 누락 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%85%8D%EC%8A%A4%EC%B3%90-%EB%88%84%EB%9D%BD-%EB%AC%B8%EC%A0%9C)  
 [파일 다이얼로그 위치와 모델링 크기값](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9D%B4%EC%96%BC%EB%A1%9C%EA%B7%B8-%EC%9C%84%EC%B9%98%EC%99%80-%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%81%AC%EA%B8%B0%EA%B0%92)  
-[빔 프로젝터 모델링 투과 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%88%AC%EA%B3%BC-%EB%AC%B8%EC%A0%9C)
+[빔 프로젝터 모델링 투과 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%88%AC%EA%B3%BC-%EB%AC%B8%EC%A0%9C)  
+[성능 저하 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EC%84%B1%EB%8A%A5-%EC%A0%80%ED%95%98-%EB%AC%B8%EC%A0%9C)  
