@@ -35,3 +35,11 @@ GLSL은 쉐이더 언어로 본 프로그램에서 프로젝션 맵핑과 직접
 텍스쳐 연산은 모두 쉐이더를 통해 이루어지는만큼 쉐이더는 핵심적인 요소이다.  
 마찬가지로 openFrameworks 자체적으로 OpenGL을 제공하는만큼  
 쉐이더 언어인 GLSL도 기본적으로 openFrameworks가 제공한다.  
+
+OpenGl is API that 2D, 3D graphic calcuation  
+openFrameworks itself is linked with OpenGL  
+and for the convenience from a programmer's point,  
+many OpenGL codes are refined as openframeworks style method.  
+GLSL is shader programming language which is playing important role  
+in calculating texture part in this program.  
+same as OpenGL, GLSL is included in openFrameworks fundamentally.  
