@@ -13,7 +13,7 @@ for the detailed content about install, note to instruction in link URL
 .../(openframeworks 설치폴더명)/apps/myApps 디렉토리에 옮겨놓는다.  
 xcodeproj 파일을 열고 나서 64bit release 모드로 컴파일  
 
-(Download code in this repository and then, decompress to  
+Download code in this repository and then, decompress to  
 .../(openframeworks installed name)/apps/myApps directory  
 open the xcodeproj file, compile in 64bit release mode  
 
