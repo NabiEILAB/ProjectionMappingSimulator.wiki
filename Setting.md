@@ -26,6 +26,11 @@ Addon 리스트
 - ofxGui (첫 생성시에 사용했으나 현 버전에서는 안씀)  
 - ofxOpenCv (첫 생성시에 사용했으나 현 버전에서는 안씀)  
 
+프로젝트 생성 후 깃헙의 코드를 압축해제하여  
+src폴더의 소스코드파일을 프로젝트에 적용  
+bin 폴더내에 있는 파일들을 모두 솔루션 디렉토리에 옮겨놓는다.  
+그 후 64bit release 모드로 컴파일  
+
 In Visual Studio, make new openFrameworks project solution  
 during the solution wizard, you need to append some openFrameworks addons  
 you can choose the addons on solution wizard.  
@@ -33,11 +38,6 @@ Requirement of addon list
 - ofxAssimpModelLoader (crucial !!!)  
 - ofxGui (partially used for early version, not needed now)  
 - ofxOpenCv (partially used for early version, not needed now)  
-
-프로젝트 생성 후 깃헙의 코드를 압축해제하여  
-src폴더의 소스코드파일을 프로젝트에 적용  
-bin 폴더내에 있는 파일들을 모두 솔루션 디렉토리에 옮겨놓는다.  
-그 후 64bit release 모드로 컴파일  
 
 decompress the archive and then,  
 apply source codes in src folder and  
