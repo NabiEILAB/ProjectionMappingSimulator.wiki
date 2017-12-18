@@ -23,7 +23,7 @@ user can save the current project as txt file to specific directory where user w
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/DropDownMenu/screenshot04.png]]   
 저장과 마찬가지로 파일 다이얼로그를 통해 저장된 txt파일을 토대로  
 시뮬레이션 상황에 맞게 오브젝트들을 재배치하는 역할을 한다.  
-through the file dialog system given by OS same as 'save project',
+through the file dialog system given by OS same as 'save project',  
 user can load the project's scenario to the current scene  
 
 
