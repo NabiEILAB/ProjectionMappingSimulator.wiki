@@ -10,9 +10,17 @@ rendering grid coordinate in empty 3D space
 마우스 클릭으로 누르고 있으면 해당 이미지에  
 상응하는 시점변환을 마우스 버튼을 놓을 때까지 지속된다.  
 마우스 뿐만 아니라 키보드 입력으로도 변환이 가능하다.  
-  
+
+to manipulate camera view which is rendering current scene,  
+you can use UI panel equivalent to above picture.  
+for the pressing button, camera moves toward corresponding to button image.  
+it keeps moving until you release the button.  
+you can also use keyboard key to move camera  
+
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot03.png]]   
 현 시점이 바라보는 곳으로 화면을 줌인 또는 줌 아웃을 하는 기능을 담당한다.  
+these buttons acting as zoom-in, zoom-out toward current views target.  
+
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot04.png]]   
 '+' 버튼은 줌인을 뜻하며 키보드 'e'키를 통해서도 이용이 가능하다.  
 '-' 버튼은 줌아웃을 뜻하며 키보드 'q'키를 통해서도 이용이 가능하다.  
