@@ -4,11 +4,11 @@
 
 # How to use
 [Setting](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/Setting)  
-[메인화면(Main View)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-(Main-View))  
-[드롭다운 메뉴(Drop down menu)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4-(Drop-down-menu))  
-[3D 모델링(3D Modeling)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/3D-%EB%AA%A8%EB%8D%B8%EB%A7%81-(3D-Modeling))  
-[빔 프로젝터](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0)  
-[MappingApp 윈도우](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/MappingApp-%EC%9C%88%EB%8F%84%EC%9A%B0)  
+[메인화면 (Main View)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-(Main-View))  
+[드롭다운 메뉴 (Drop down menu)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%A9%94%EB%89%B4-(Drop-down-menu))  
+[3D 모델링 (3D Modeling)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/3D-%EB%AA%A8%EB%8D%B8%EB%A7%81-(3D-Modeling))  
+[빔 프로젝터 (Beam projector)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0)  
+[MappingApp 윈도우 (MappingApp Window)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/MappingApp-%EC%9C%88%EB%8F%84%EC%9A%B0)  
 
 # Implementation
 [클래스 설명](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EB%AA%85)  
