@@ -1,7 +1,7 @@
 ## 메인 화면 UI (Main View UI)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot01.png]]    
 비어있는 3D 공간에 그리드 좌표가 그려진 형태로 렌더링  
-rendering Grid coordinate in empty 3D space  
+rendering grid coordinate in empty 3D space  
   
 ### 시점 이동  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot02.png]]   
