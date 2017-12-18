@@ -24,6 +24,8 @@ these buttons are acting as zoom-in, zoom-out toward current views target.
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot04.png]]   
 '+' 버튼은 줌인을 뜻하며 키보드 'e'키를 통해서도 이용이 가능하다.  
 '-' 버튼은 줌아웃을 뜻하며 키보드 'q'키를 통해서도 이용이 가능하다.  
+'+' button means zoom-in. you can use it through 'e' key.  
+'-' button means zoom-out. you can use it through 'q' key.  
   
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot05.png]]   
 해당 패널에서는 화살표 방향으로 총 3종류의 시점변환을 할 수 있게 한다.   
