@@ -4,8 +4,8 @@
 상단의 링크를 통해서 자신이 이용하는 버전이 Mac OS인지 Windows인지 구분하여 설치  
 설치법은 해당 홈페이지의 가이드라인에 따라 설치  
 
-above the link, install openFrameworks corresponding to your OS
-for the detailed content about install, note to instruction in link URL
+above the link, install openFrameworks corresponding to your OS.  
+for the detailed content about install, note to instruction in link URL  
 
 ## 코드 다운로드 (Download code)  
 ### Mac OS  
@@ -20,16 +20,16 @@ open the xcodeproj file, compile in 64bit release mode
 ### Windows  
 Visual Studio로 'openFrameworks 전용' 프로젝트와 솔루션을 생성한다.  
 프로젝트 생성시 소스코드 구동을 위해서 별개의 openFrameworks의 addon을 첨부하여 생성해야한다.  
-addon은 Visual Studio의 솔루션 프로젝트 생성 마법사에서 선택할 수 있다.
+addon은 Visual Studio의 솔루션 프로젝트 생성 마법사에서 선택할 수 있다.  
 Addon 리스트  
 - ofxAssimpModelLoader (필수 !!!)  
 - ofxGui (첫 생성시에 사용했으나 현 버전에서는 안씀)  
-- ofxOpenCv (첫 생성시에 사용했으나 현 버전에서는 안씀) 
+- ofxOpenCv (첫 생성시에 사용했으나 현 버전에서는 안씀)  
 
-In Visual Studio, make new openFrameworks project solution 
+In Visual Studio, make new openFrameworks project solution  
 during the solution wizard, you need to append some openFrameworks addons  
 you can choose the addons on solution wizard.  
-Requirement of addon list
+Requirement of addon list  
 - ofxAssimpModelLoader (crucial !!!)  
 - ofxGui (partially used for early version, not needed now)  
 - ofxOpenCv (partially used for early version, not needed now)  
