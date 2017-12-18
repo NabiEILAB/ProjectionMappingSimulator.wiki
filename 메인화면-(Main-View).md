@@ -3,7 +3,7 @@
 비어있는 3D 공간에 그리드 좌표가 그려진 형태로 렌더링  
 rendering grid coordinate in empty 3D space  
   
-### 시점 이동  
+### 시점 이동 (Moving camera view)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot02.png]]   
 현재 렌더링되는 화면상에서 시점을 변환하기 위해  
 그림과 같은 UI패널을 이용한다.  
