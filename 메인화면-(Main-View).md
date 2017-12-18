@@ -19,7 +19,7 @@ you can also use keyboard key to move camera
 
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot03.png]]   
 현 시점이 바라보는 곳으로 화면을 줌인 또는 줌 아웃을 하는 기능을 담당한다.  
-these buttons acting as zoom-in, zoom-out toward current views target.  
+these buttons are acting as zoom-in, zoom-out toward current views target.  
 
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot04.png]]   
 '+' 버튼은 줌인을 뜻하며 키보드 'e'키를 통해서도 이용이 가능하다.  
