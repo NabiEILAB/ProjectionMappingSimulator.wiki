@@ -47,8 +47,8 @@ Translate mode is moves camera toward to corresponding arrow button horizontally
   
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot07.png]]   
 Rotate는 시점의 현 좌표는 고정된 상태에서 시점이 바라보는 곳을 회전을 통해 변환한다.  
-Rotate mode is rotates camera within fixed current camera position.  
+Rotate mode is rotates camera with fixing current camera position.  
   
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Main/screenshot08.png]]   
 Orbit은 시점이 바라보는 타겟 좌표를 고정한채 타겟과의 거리는 유지하면서 주변을 배회하며 회전한다.  
-Orbit mode is moves camera just like rotate target within maintaining distance  
+Orbit mode is moves camera just like rotate target with maintaining distance  
