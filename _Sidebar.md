@@ -4,7 +4,7 @@
 [개요 (Summary)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EA%B0%9C%EC%9A%94-(Summary))  
 
 # How to use
-[Setting](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/Setting)  
+[셋업 (Setting up)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EC%85%8B%EC%97%85-(Setting-up))  
 
 [메인화면 (Main View)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-(Main-View))  
 
