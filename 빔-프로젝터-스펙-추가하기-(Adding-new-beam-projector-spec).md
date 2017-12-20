@@ -1,11 +1,11 @@
-## 빔 프로젝터 스펙
+## 빔 프로젝터 스펙 (Beam projector spec)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/AddingSpec/screenshot01.png]]  
 본 시뮬레이션 프로그램에서는 실제 이용되고 있는 빔 프로젝터와  
 동일한 성능으로 시뮬레이션을 할 수 있는 기능을 지원한다.  
 사용자는 원하는 빔 프로젝터 모델을 골라서 시뮬레이션에 이용할 수 있지만  
 현재는 20개 정도만 모아둔 상태이다.  
 
-## 스펙 리스트 txt파일 수정
+## 스펙 리스트 txt파일 수정 (Modifying spec list txt file)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/AddingSpec/screenshot02.png]]  
 (프로젝트 폴더명)/bin/data/Spec 디렉토리를 보면  
 projector_spec_list라는 txt파일이 있다.  
