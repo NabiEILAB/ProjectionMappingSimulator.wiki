@@ -69,7 +69,7 @@ and click the 'delete beam projector'.
 In real projection mapping, using multiple beam projectors  
 at the same time is a usual. this simulation has implemented  
 multiple beam projectors rendering. but, for the performance issue,  
-only 7 projectors can be rendered at the same time.  
+I've restricted the number of projectors that can be created.  
 
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Projector/screenshot09.png]]  
 
