@@ -17,7 +17,7 @@
 [MappingApp 윈도우 (MappingApp Window)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/MappingApp-%EC%9C%88%EB%8F%84%EC%9A%B0-(MappingApp-window))  
 
 # Implementation
-[클래스 설명 (Class info)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EB%AA%85)  
+[클래스 설명 (Class info)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EB%AA%85-(Class-info))  
 
 [쉐이더 프로그래밍 (Shader Programming)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EC%89%90%EC%9D%B4%EB%8D%94-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-(Shader-Programming))  
 # Customization
