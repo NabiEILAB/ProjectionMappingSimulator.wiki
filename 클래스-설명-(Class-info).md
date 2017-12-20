@@ -1,7 +1,7 @@
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/ClassInfo/screenshot01.png]]  
 본 프로그램에서 크게 3개의 클래스를 직접 구현하여 이용한다.  
 
-## ofApp 클래스  
+## ofApp 클래스 (ofApp Class)  
 openFrameworks 프로젝트 생성시 자동으로 생성되는 클래스로  
 본 프로그램에서 메인화면의 역할을 수행한다.  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/ClassInfo/screenshot02.png]]  
@@ -16,7 +16,7 @@ ofBaseApp의 형태로 ofApp 클래스는 내부에서 매 렌더링마다
 3D 모델링, Projector 클래스 그리고 쉐이더 파일을 이용해  
 프로젝션 맵핑을 연산한 결과를 화면에 그리는 역할을 한다.  
 
-## Projector 클래스  
+## Projector 클래스 (Projector Class)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/ClassInfo/screenshot04.png]]  
 Projector는 빔 프로젝터의 역할을 수행하는 클래스로  
 3차원의 가상공간의 빔 프로젝터라 생각하면 된다.  
@@ -25,7 +25,7 @@ Projector는 빔 프로젝터의 역할을 수행하는 클래스로
 비디오 영상의 텍스쳐 같은 경우는 모든 프로젝터마다 FBO라는 별도의 메모리  
 공간에 저장하게끔 설계되어 있다.  
 
-## MappingApp 클래스  
+## MappingApp 클래스 (MappingApp Class)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/ClassInfo/screenshot05.png]]  
 MappingApp은 Projector 클래스와 연계하는데에 목적을 두는 클래스이다.  
 크게 빔 프로젝터의 스펙 리스트를 저장한 txt파일을 읽어들여  
