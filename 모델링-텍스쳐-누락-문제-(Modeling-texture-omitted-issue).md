@@ -1,4 +1,4 @@
-## 텍스쳐 누락
+## 텍스쳐 누락 (Omitted texture)
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/TextureOmittedProblem/screenshot01.png]]  
 본 프로그램에서는 모델링 파일의 메쉬정보만을 추출하여 이용하기 때문에  
 모델링을 불러오는 과정에서 메쉬정보를 정점(Vertex)에 따라 재계산하는  
