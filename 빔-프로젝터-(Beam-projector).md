@@ -15,7 +15,7 @@ if you press the sub menu, then beam projector object will be generated.
 Beam projector objects are also clickable, and  
 turns to green if you click them.  
 
-[[https://github.com/NabiEILAB/ProjectionMappingSimulatorblob/master/wiki/Projector/screenshot03.png]]  
+[[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Projector/screenshot03.png]]  
 빔 프로젝터 오브젝트를 클릭한 상태에서 하단에 슬라이더 패널이 등장한다.  
 패널을 통해 클릭된 빔 프로젝터의 좌표이동과 회전을 슬라이더를 통해 해낼 수 있다.  
 마찬가지로 '+','-' 버튼을 통해 섬세한 변환이 가능하다.  
