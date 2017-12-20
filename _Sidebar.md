@@ -17,9 +17,9 @@
 [MappingApp 윈도우 (MappingApp Window)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/MappingApp-%EC%9C%88%EB%8F%84%EC%9A%B0-(MappingApp-window))  
 
 # Implementation
-[클래스 설명](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EB%AA%85)  
+[클래스 설명 (Class info)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EB%AA%85)  
 
-[Shader Programming](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/Shader-Programming)  
+[쉐이더 프로그래밍 (Shader Programming)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EC%89%90%EC%9D%B4%EB%8D%94-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-(Shader-Programming))  
 # Customization
 
 [빔 프로젝터 스펙 추가하기 (Adding new beam projector spec)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0-%EC%8A%A4%ED%8E%99-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0-(Adding-new-beam-projector-spec))
