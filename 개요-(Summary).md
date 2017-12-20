@@ -36,7 +36,7 @@ GLSL은 쉐이더 언어로 본 프로그램에서 프로젝션 맵핑과 직접
 마찬가지로 openFrameworks 자체적으로 OpenGL을 제공하는만큼  
 쉐이더 언어인 GLSL도 기본적으로 openFrameworks가 제공한다.  
 
-OpenGL is API that 2D, 3D graphic calcuation  
+OpenGL is API about 2D, 3D graphic calcuation  
 openFrameworks itself is linked with OpenGL  
 and for the convenience from a programmer's point,  
 many OpenGL codes are refined as openframeworks style method.  
