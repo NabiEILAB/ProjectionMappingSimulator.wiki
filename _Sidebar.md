@@ -27,7 +27,7 @@
 
 [모델링 텍스쳐 누락 문제 (Texture omitting issue)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%85%8D%EC%8A%A4%EC%B3%90-%EB%88%84%EB%9D%BD-%EB%AC%B8%EC%A0%9C-(Texture-omitting-issue))  
 
-[모델링 크기 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%AA%A8%EB%8D%B8%EB%A7%81-%EB%A1%9C%EB%94%A9-%ED%81%AC%EA%B8%B0-%EB%AC%B8%EC%A0%9C-(Imported-modeling-size-issue))  
+[모델링 크기 문제 (Imported modeling size issue)](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%AA%A8%EB%8D%B8%EB%A7%81-%EB%A1%9C%EB%94%A9-%ED%81%AC%EA%B8%B0-%EB%AC%B8%EC%A0%9C-(Imported-modeling-size-issue))  
 
 [빔 프로젝터 모델링 투과 문제](https://github.com/NabiEILAB/ProjectionMappingSimulator/wiki/%EB%B9%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81-%ED%88%AC%EA%B3%BC-%EB%AC%B8%EC%A0%9C)  
 
