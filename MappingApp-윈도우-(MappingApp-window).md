@@ -47,7 +47,7 @@ Barco의 F32 1080p라는 제품의 경우 스펙을 보면 영상을 16:9로 투
 http://www.projectorcentral.com/projection-calculator-pro.cfm  
 
 for example, 16:9 aspect ratio video that projected from  
-Barco's F32 1080p model has a 759 x 427 resolution.  
+Barco's F32 1080p model has a 759 x 427 resolution, if its distance between object is 600cm.  
 in simulation program, video's size is same as real data.(200cm per grid)  
 beam projector spec list 
 link : http://www.projectorcentral.com/projection-calculator-pro.cfm  
