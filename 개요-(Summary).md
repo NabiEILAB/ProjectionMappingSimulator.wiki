@@ -1,4 +1,4 @@
-## 본 프로그램은? (About Program?)  
+## 본 프로그램은? (About Program)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Summary/screenshot01.png]]  
 
 빔 프로젝터를 이용해 영상물을 특정한 오브젝트에 투영시키는 프로젝션 맵핑을 본 시뮬레이션 프로그램을 통해 사용자가 경험할 수 있다.
