@@ -1,16 +1,16 @@
-## 본 프로그램은? (About this program?)  
+## 본 프로그램은? (About Program?)  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Summary/screenshot01.png]]  
-빔 프로젝터를 이용하여 영상물을 특정한 물체에 투영시키는  
-프로젝션 맵핑(Projection Mapping)을 컴퓨터 프로그램을 이용하여  
-시뮬레이션 하는 프로그램으로 사용자는 프로그램과 영상물, 3D 모델링파일만 있으면  
-별도의 큰 비용 없이도 손쉽게 프로젝션 맵핑에 대한 체험 및 시뮬레이션을 할 수 있다.  
+
+빔 프로젝터를 이용해 영상물을 특정한 오브젝트에 투영시키는 프로젝션 맵핑을 본 시뮬레이션 프로그램을 통해 사용자가 경험할 수 있다.
+사용자는 프로그램과 영상물, 3D 모델링 파일만으로도 별도의 비용 없이 손쉽게 프로젝션 맵핑에 대한 체험 및 시뮬레이션을 할 수 있다.  
+
 
 Simulating projection mapping, a projecting video onto specific object  
 using beam projector through this computer program.  
 with multimedia video file, 3D modeling file and this solution program  
 you can experience projection mapping without any expensive cost.  
 
-## 구현에 쓰인 레퍼런스 (References used for implementation)  
+## 구현에 쓰인 레퍼런스 (References)  
 ### openFrameworks  
 [[https://github.com/NabiEILAB/ProjectionMappingSimulator/blob/master/wiki/Summary/screenshot02.png]]  
 openFrameworks는 C++ 기반의 오픈소스 라이브러리로 렌더링과 관련된  
